@@ -1,0 +1,37 @@
+﻿@model UsuarioDeporte
+
+<a asp-controller="Deportes" asp-action="Index">Back</a>
+<br />
+<table border="1" cellpadding="8" style="margin-top:10px;">
+    <tr>
+        <td rowspan="8" style="vertical-align:top; text-align:center;">
+            <img src="@Model.Imagen" style="width:200px; height:200px" />
+        </td>
+        <th>ID</th>
+        <td>@Model.IdUsuario</td>
+    </tr>
+    <tr>
+        <th>Nombre</th>
+        <td>@(Model.Nombre + " " + Model.Apellido)</td>
+    </tr>
+    <tr>
+        <th>Email</th>
+        <td>@Model.Email</td>
+    </tr>
+    <tr>
+        <th>Curso</th>
+        <td>@Model.NombreCurso</td>
+    </tr>
+    <tr>
+        <th>Actividad</th>
+        <td>@Model.NombreActividad</td>
+    </tr>
+    <tr>
+        <th>Fecha Inscripción</th>
+        <td>@Model.FechaInscripcion</td>
+    </tr>
+    <tr>
+        <th>Quiere ser capitán</th>
+        <td>@Model.QuiereSerCapitan</td>
+    </tr>
+</table>
